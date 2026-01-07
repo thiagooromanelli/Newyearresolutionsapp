@@ -10,7 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: 'Newyearresolutionsapp'
+  base: 'Newyearresolutionsapp',
   resolve: {
     alias: {
       // Alias @ to the src directory
